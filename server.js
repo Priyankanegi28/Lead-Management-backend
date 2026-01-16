@@ -12,7 +12,7 @@ const app = express();
 const corsOptions = {
   origin: [
     'http://localhost:3000',
-    'https://your-netlify-app.netlify.app', // Will update after deployment
+    'https://lead-managemnt.netlify.app',
     process.env.FRONTEND_URL
   ].filter(Boolean),
   credentials: true,
